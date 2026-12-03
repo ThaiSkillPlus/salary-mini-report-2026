@@ -10,7 +10,7 @@ window.SITE_CONFIG = {
   // ---------- หลังบ้าน (Google Apps Script) ----------
   // ใส่ URL ของ Web app ที่ได้จากการ Deploy (ลงท้ายด้วย /exec)  >>> สำคัญ <<<
   // เว้นว่าง = ปิดระบบสมาชิก (ส่วนที่ล็อกจะแจ้งว่าระบบยังไม่เปิดใช้งาน)
-  apiUrl: "",
+  apiUrl: "https://script.google.com/macros/s/AKfycbxd_DrjhWzleg66dyzc3fGMcusaalSuMx78MBlr1Y_n9dkFxMffL-M4vDhPNwW8kUc2pw/exec",
 
   // สิทธิ์ตั้งต้นของแต่ละ Part (ใช้แสดงผลก่อนโหลดค่าจริงจากชีต "ตั้งค่า" · ค่าจริงอยู่ที่หลังบ้าน)
   // public = ทุกคน · registered = ลงทะเบียนแล้ว · member = สมาชิก
